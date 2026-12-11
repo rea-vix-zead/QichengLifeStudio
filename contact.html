@@ -3,7 +3,7 @@
 <header class="site-header"><nav class="navbar container" aria-label="主要導覽"><a class="brand" href="index.html"><span class="brand-zh">啟程生活規劃工作室</span><span class="brand-en">QichengLifeStudio</span></a><div class="nav-links"><details class="nav-dropdown"><summary><span>服務項目</span><small>Services ▾</small></summary><div class="nav-dropdown-menu"><a href="services.html"><span>服務總覽</span><small>Overview</small></a><a href="planning.html"><span>生活與人生規劃</span><small>Planning</small></a><a href="management.html"><span>行動與目標安排</span><small>Action Planning</small></a><a href="services.html#financial-organization"><span>基礎財務整理</span><small>Budgeting</small></a><a href="services.html#space-planning"><span>基礎室內空間規劃</span><small>Space Planning</small></a><a href="consultation.html"><span>需求討論</span><small>Discussion</small></a><a href="education.html"><span>入門分享</span><small>Learning</small></a></div></details><details class="nav-dropdown"><summary><span>認識工作室</span><small>Studio ▾</small></summary><div class="nav-dropdown-menu"><a href="about.html"><span>關於我們</span><small>About</small></a><a href="process.html"><span>合作流程</span><small>Process</small></a></div></details><details class="nav-dropdown"><summary><span>資訊中心</span><small>Explore ▾</small></summary><div class="nav-dropdown-menu"><a href="faq.html"><span>常見問題</span><small>FAQ</small></a><a href="examples.html"><span>成果示範</span><small>Examples</small></a><a href="privacy.html"><span>隱私權說明</span><small>Privacy</small></a></div></details><a href="contact.html" aria-current="page"><span>聯絡我們</span><small>Contact</small></a></div></nav></header>
 <main class="subpage"><nav class="breadcrumbs container" aria-label="頁面路徑"><a href="index.html">首頁</a><span aria-hidden="true">/</span><span aria-current="page">聯絡我們</span></nav><section class="hero hero-compact container"><p class="eyebrow">CONTACT</p><h1>先說說你的需求，<br><span>我們一起確認下一步。</span></h1><p class="hero-description">先說說你遇到的問題和希望改變的事。可在下方整理需求後寄出電子郵件，我們會依你留下的聯絡方式回覆。</p><div class="hero-actions"><a class="button" href="#inquiry-form">整理服務需求</a></div></section>
 <section class="section container">
-<div class="section-heading"><p class="eyebrow">SERVICE INQUIRY</p><h2>整理服務需求</h2><p>先填寫基本需求，預算與合作偏好可留待討論。標示「必填」的欄位請務必填寫。</p><p>這裡會將需求整理成郵件，並開啟你裝置上的郵件程式，供你確認後寄出。</p></div>
+<div class="section-heading"><p class="eyebrow">SERVICE INQUIRY</p><h2>整理服務需求</h2><p>可以先寫你現在卡在哪裡、想改善什麼，以及有哪些時間或預算限制。空間規劃可補上房間用途和大約尺寸。標示「必填」的欄位請務必填寫。</p><p>這裡會將需求整理成郵件，並開啟你裝置上的郵件程式，供你確認後寄出。</p></div>
 <form class="inquiry-form" id="inquiry-form">
 <p class="form-note">工作室原則上由兩位核心成員共同評估與提供服務。如希望特定事項只由其中一位處理，可在下方提出，我們會先確認是否可行。外部專員與律師不會自動取得你的資料，詳見<a href="privacy.html" target="_blank" rel="noopener noreferrer">隱私權與資料使用說明</a>。</p>
 <div class="form-grid">
@@ -11,12 +11,12 @@
 <label>電子郵件（方便回覆，必填）<input name="回覆信箱" type="email" autocomplete="email" required maxlength="120" placeholder="方便回覆的信箱"></label>
 <fieldset class="form-wide" aria-describedby="service-note"><legend>希望獲得哪些服務？（可複選，必填）</legend><div class="choice-grid">
 <label><input type="checkbox" name="希望服務" value="生活規劃與作息安排"> 生活規劃與作息安排</label>
-<label><input type="checkbox" name="希望服務" value="人生方向與目標規劃"> 人生方向與目標規劃</label>
+<label><input type="checkbox" name="希望服務" value="人生方向與目標規劃" data-service="life"> 人生方向與目標規劃</label>
 <label><input type="checkbox" name="希望服務" value="學業與職涯安排"> 學業與職涯安排</label>
-<label><input type="checkbox" name="希望服務" value="行動安排與進度追蹤"> 行動安排與進度追蹤</label>
-<label><input type="checkbox" name="希望服務" value="基礎預算與收支整理"> 基礎預算與收支整理</label>
+<label><input type="checkbox" name="希望服務" value="行動安排與進度追蹤" data-service="action"> 行動安排與進度追蹤</label>
+<label><input type="checkbox" name="希望服務" value="基礎預算與收支整理" data-service="finance"> 基礎預算與收支整理</label>
 <label><input type="checkbox" name="希望服務" value="需求討論與問題整理"> 需求討論與問題整理</label>
-<label><input type="checkbox" name="希望服務" value="基礎室內空間規劃"> 基礎室內空間規劃</label>
+<label><input type="checkbox" name="希望服務" value="基礎室內空間規劃" data-service="space"> 基礎室內空間規劃</label>
 <label><input type="checkbox" name="希望服務" value="其他／尚不確定"> 其他／尚不確定</label>
 </div><p class="form-note" id="service-note">請至少選一項，也可以選「其他／尚不確定」。基礎財務整理僅限預算、紀錄與提醒，不包含代管或操作資金。</p></fieldset>
 <label class="form-wide">目前狀況與需要的協助（必填）<textarea name="需求說明" required rows="4" maxlength="2500" placeholder="目前遇到什麼問題？最希望我們先協助哪件事？"></textarea></label>
@@ -44,7 +44,7 @@
 </form></section>
 <section class="section container"><div class="contact-methods"><div class="notice-card"><h2>也可以直接寄信</h2><p>服務內容、工作範圍與費用會在承接前逐項說明，確認後再開始。</p><a class="contact-address" href="mailto:qicheng_life_studio@goldfishgateway.com">qicheng_life_studio@goldfishgateway.com</a></div><div class="notice-card"><h2>追蹤工作室最新消息</h2><p>Follow our studio updates</p><a class="contact-address" href="https://www.facebook.com/QichengLifeStudio/" target="_blank" rel="noopener noreferrer">Facebook 粉絲專頁｜QichengLifeStudio →</a></div></div></section></main>
 <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-zh">啟程生活規劃工作室</span><span class="brand-en">QichengLifeStudio</span></a><p>生活與人生規劃・行動安排・財務整理・室內空間規劃</p><p class="copyright">© 2026 啟程生活規劃工作室｜QichengLifeStudio</p></div><div class="daily-visitors" aria-label="每日訪客統計"><p>今日訪客：<strong data-daily-visitors>載入中</strong> <span>（瀏覽器估算）</span><span class="visitor-date" data-visitor-day>台灣時間</span></p><p class="visitor-note">同一瀏覽器每日計一次；無痕模式、清除資料或不同裝置可能另計。</p></div></footer>
-<script defer src="js/contact.js?v=20261118-intake"></script><script defer src="js/navigation.js?v=20261115-audit"></script></body></html>
+<script defer src="js/contact.js?v=20261212-service"></script><script defer src="js/navigation.js?v=20261115-audit"></script></body></html>
 
 
 

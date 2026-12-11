@@ -3,6 +3,10 @@ const contactMethod = inquiryForm.elements.namedItem('偏好聯絡方式');
 const contactFields = inquiryForm.querySelectorAll('[data-contact]');
 const serviceChoices = Array.from(inquiryForm.querySelectorAll('[name="希望服務"]'));
 
+const requestedService = new URLSearchParams(window.location.search).get('service');
+const matchingChoice = serviceChoices.find(choice => choice.dataset.service === requestedService);
+if (matchingChoice) matchingChoice.checked = true;
+
 function updateContactFields() {
     contactFields.forEach(label => {
         const active = label.dataset.contact === contactMethod.value;
