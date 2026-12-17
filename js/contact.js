@@ -7,6 +7,25 @@ const requestedService = new URLSearchParams(window.location.search).get('servic
 const matchingChoice = serviceChoices.find(choice => choice.dataset.service === requestedService);
 if (matchingChoice) matchingChoice.checked = true;
 
+const summary = document.createElement('p');
+summary.className = 'service-summary';
+summary.setAttribute('role', 'status');
+const selection = document.createElement('span');
+const changeLink = document.createElement('a');
+changeLink.href = '#choices';
+changeLink.textContent = '調整選項';
+summary.append(selection, changeLink);
+inquiryForm.prepend(summary);
+function showSelection() {
+    const picked = serviceChoices.filter(input => input.checked).map(input => input.value);
+    summary.hidden = !picked.length;
+    selection.textContent = '已選服務　' + picked.join('、');
+}
+inquiryForm.addEventListener('change', showSelection);
+inquiryForm.addEventListener('reset', () => setTimeout(showSelection, 0));
+window.addEventListener('pageshow', showSelection);
+showSelection();
+
 function updateContactFields() {
     contactFields.forEach(label => {
         const active = label.dataset.contact === contactMethod.value;
