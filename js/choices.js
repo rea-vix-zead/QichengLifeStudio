@@ -6,7 +6,9 @@
     if (!links.length || panels.some(p => !p || !root.contains(p))) continue;
     const render = (jump = false) => {
       const selected = links.findIndex(a => a.hash === location.hash);
-      const active = Math.max(0, selected);
+      const detail = { '#financial-organization': '#pick-finance', '#space-planning': '#pick-space' };
+      const related = links.findIndex(a => a.hash === detail[location.hash]);
+      const active = Math.max(0, selected, related);
       links.forEach((a, i) => {
         if (active === i) a.setAttribute('aria-current', 'location');
         else a.removeAttribute('aria-current');
